@@ -3,6 +3,8 @@
 Computer & Systems Engineering student at **Ain Shams University** & Online Physics Exchange Student at **Philipps-Universität Marburg**. Focused on **AI/ML**, **GenAI** (RAG pipelines, LLM agents), and scalable **Data Engineering**.
 
 ### Highlights
+- 💼 **Orange** (Networking & Cybersecurity Trainee)
+- 💼 **e-Finance** (Data & Technology Trainee)
 - 🏆 **1st Place Winner** @ Alexandria Quantum Hackathon (2026)
 - 🚀 **Founder** @ Learn Space
 - 🎓 **Certifications & Training:** Huawei HCIA-AI · DEPI AI & Data Science · ITI RAG & IoT
