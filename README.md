@@ -1,6 +1,6 @@
 # Hi, I'm Abdallah Allam 👋
 
-Computer & Systems Engineering student at **Ain Shams University** (GPA: 3.12/4.0) & Online Physics Exchange Student at **Philipps-Universität Marburg**. Focused on **AI/ML**, **GenAI** (RAG pipelines, LLM agents), and scalable **Data Engineering**.
+Computer & Systems Engineering student at **Ain Shams University** & Online Physics Exchange Student at **Philipps-Universität Marburg**. Focused on **AI/ML**, **GenAI** (RAG pipelines, LLM agents), and scalable **Data Engineering**.
 
 ### Highlights
 - 🏆 **1st Place Winner** @ Alexandria Quantum Hackathon (2026)
