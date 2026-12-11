@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Abdallah Allam 👋
 
-<!--
-**Allam4/Allam4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer & Systems Engineering student at **Ain Shams University** (GPA: 3.12/4.0) & Online Physics Exchange Student at **Philipps-Universität Marburg**. Focused on **AI/ML**, **GenAI** (RAG pipelines, LLM agents), and scalable **Data Engineering**.
 
-Here are some ideas to get you started:
+### Highlights
+- 🏆 **1st Place Winner** @ Alexandria Quantum Hackathon (2026)
+- 🚀 **Founder** @ Learn Space
+- 🎓 **Certifications & Training:** Huawei HCIA-AI · DEPI AI & Data Science · ITI RAG & IoT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+`Python` · `SQL` · `C++` · `PySpark` · `LangChain` · `LlamaIndex` · `FAISS` · `FastAPI` · `Streamlit` · `Pandas` · `NumPy` · `Git`
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/abdallah-allam4) | [abdallahkhaled611@gmail.com](mailto:abdallahkhaled611@gmail.com)
